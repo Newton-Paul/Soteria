@@ -1,0 +1,392 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, sans-serif;
+}
+body{
+    background-color: #f9fafb;
+    color: #333;
+    line-height: 1.5;
+}
+
+
+
+.site-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #e0f2e9;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: auto;
+    margin-left: 2px;
+    gap: 15px;
+}
+.brand img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    display: block;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.brand .title{
+    margin:0;
+    font-size:1.7rem;
+    font-weight: 700;
+    font-family: system-ui, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue';
+    width: auto;
+    color: #395276;
+    letter-spacing: 0.5px;
+}
+.brand .tag{
+    font-size: 0.95rem;
+    color:#6b6b6b;
+    letter-spacing: 0.3px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 1.3rem;
+    margin: 0;
+    margin-left: 80px;
+}
+nav a{
+    text-decoration: none;
+    color:#0f095e;
+    font-weight: 500;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+.nav a:hover, .nav a.active{background: rgba(25,118,200,.08); color: #395276;}
+
+/*Responsive Navbar*/
+@media(max-width:768px){
+    .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 1.2rem;
+    }
+    .nav a{
+        flex-wrap: wrap;
+        gap: 0.8rem;
+        margin-top: 0.5rem;
+    }
+    .logo-tagline{
+        font-size: 0.7rem;
+    }
+}
+/*Hero section*/
+.hero{
+    position: relative;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #daebf9;
+    text-align: center;
+}
+.hero-video{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(65%);
+}
+.hero-content{
+    max-width: 700px;
+    padding: 0 1rem;
+}
+.hero-content h1{
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+.hero-content p{
+    margin-bottom: 2rem;
+}
+.hero-buttons .btn{
+    margin:0.5rem;
+}
+/*Buttons*/
+.btn{
+    display: inline-block;
+    padding: 8px 17px;
+    font-size: 15px;
+    color: #fff;
+    background-color: #48d2fc;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+.btn:hover{transform: scale(1.05);}
+
+/*Sections*/
+section{
+    padding: 4rem 0;
+}
+h2{
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+.about p{
+    text-align: center;
+}
+
+/*Grid Lyouts*/
+.services-grid,.impact-grid,.volunteer-grid,.aim{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 8px;
+    width: 100%;
+}
+.services-card,.impact-card,.vol-card,.vision,.mission{
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    width: 90%;
+    justify-content: space-between;
+    margin: 0 auto 30px;
+}
+.services-card p,.impact-card p,.vol-card p,.vision ,.mission {
+    text-align: center;
+    padding: 7px 10px 8px;
+}
+.services-card:hover,.impact-card:hover,.vol-card:hover,.vision:hover, .mission:hover{transform: translateY(-5px);}
+.services-card img,.impact-card img,.vol-card img,.vision img,.mission img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+/*Contact form*/
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 0 100px;
+}
+input, textarea{
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+}
+input:focus, textarea:focus{
+    outline: none;
+    border-color: #54b48f;
+}
+
+/*Footer*/
+.footer{
+    background-color: #e0f2e9;
+    padding: 2rem;
+    color: #333;
+    text-align: center;
+}
+.footer-head h3, .footer-head p{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+.footer-head{
+    margin-bottom: 19px;
+}
+.footer-columns{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px, 1fr));
+    gap: 7px;
+    
+}
+footer ul{
+    list-style: none;
+    padding: 0;
+}
+footer ul li{
+    margin-bottom: 0.4rem;
+}
+.footer-columns a{
+    color: #213e7d;
+    text-decoration: none;
+}
+.footer-columns a:hover{
+    text-decoration: underline;
+}
+.social-icon svg{
+    display: flex;
+    flex-direction: column;
+    margin-right: 12px;
+    font-size: 18px;
+    color: #213e7d;
+    transition: color 0.3s ease;
+    padding: 8px;
+}
+.social-icons i:hover{transform: scale(1.1);}
+.copyright{
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+    margin-left: 0; /* remove left offset so it centers across the footer */
+    width: 100%;
+    justify-content: center;
+}
+
+/* If the copyright ends up inside the footer grid, make it span all columns so it centers */
+.footer-columns .copyright{
+    grid-column: 1 / -1;
+}
+
+.contact-form button{
+    margin: 0 300px;
+    background: #638383;
+    border-radius: 5px;
+    border: none;
+    color: rgb(252, 248, 248);
+}
+
+.vision,.mission h4{
+    text-align: center;
+}
+
+@media (max-width:1024px){
+    .hero{
+        height:70vh;
+    }
+
+    .hero h1{
+        font-size: 2.4rem;
+    }
+    .hero-content{
+        padding: 0.8rem;
+    }
+    .logo-title{
+        font-size: 1.3rem;
+    }
+    .logo-tagline{
+        font-size: 0.72rem;
+    }
+    .nav-links a{
+        padding: 0.25rem 0.4rem;
+    }
+}
+
+/*tablet & phone: stack header, enlarge touch targets, tighten spacing*/
+@media (max-width:768px){
+    /*Header stacks:logo on top, nav below*/
+    .navbar{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6rem;
+        padding: 0.9rem 1rem;
+    }
+    .logo-container{
+        width: 100%;
+        justify-content: flex-start;
+    }
+    /*navigation becomes full-width and wraps into rows for easy tapping*/
+    .nav-links a{
+        padding: 0.5rem 0.8rem;
+        border-radius: 8px;
+        background: 8px;
+        width: auto;
+        font-size: 0.95rem;
+    }
+    .nav-links a.active{
+        background: rgba(76,175,80,0.08);
+        color: #2e7d32;
+    }
+    /*Hero text scales down and becomes ore narrow*/
+    .hero h1{
+        font-size:2rem;
+        line-height: 1.12;
+    }
+    .hero p{
+        font-size: 0.95rem;
+    }
+    /*Reduce hero button sizes to fit*/
+    .hero-buttons .btn{
+        padding: 0.6rem 1rem;
+        font-size:0.95rem;
+    }
+    /*cards:reduce images height on smaller screens to save vertical space*/
+    .services-card img,.impact-card img,.vol-card img{
+        height: 160px;
+    }
+    /*footer columns stack nicely*/
+    .footer-columns{
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+    }
+}
+
+/*narrow phones: tighter layout, readable fonts, thumb-friendly buttons*/
+@media (max-width:576px){
+    body{
+        font-size: 15px;/*slightly smaller base font for narrow screens*/
+    }
+    .nav{
+        display: none;
+        padding: 0.8rem 0.9rem;
+    }
+    .logo-icon{
+        width: 36px;
+        height: 36px;
+        font-size: 1.05rem;
+    }
+    .logo-title{
+        font-size: 1.15rem;
+    }
+    .logo-tagline{
+        font-size: 0.66rem;
+    }
+    .nav-links{
+        gap: 0.5rem;
+        padding-top: 0.45rem;
+    }
+    .nav-links a{
+        flex: 1 1 45%;
+        text-align: center;
+        padding: 0.55rem 0.4rem;
+        font-size: 0.92rem;
+    }
+
+    .hero{
+        height: 60vh;
+        padding: 0 0.6rem;
+    }
+    .hero h1{
+        font-size: 1.6rem;
+    }
+    .hero p {
+        font-size: 0.9rem;
+    }
+    
+    .row {
+        margin-left: -0.35rem;
+        margin-right: -0.35rem;
+    }
+
+    .col-md-6, .col-sm-12 {
+        padding-left: 0.35rem;
+        padding-right: 0.35rem;
+    }
+    .services-card img,.impact-card img,.vol-card img{
+        height: 140px;
+    }
+    /*footer: smaller text but preserved spacing*/
+    .footer h4,.footer p,.footer ul li{
+        font-size:0.92rem;
+    }
+}
